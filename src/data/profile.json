@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Jackson Ly - DMIT Student",
+    "description": "I'm a DMIT student at NAIT, currently in my final year of study. I an interest in technology, user experience, research, and sftware development.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,40 +11,40 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "personName": "Jackson Ly",
+    "jobTitle": "Digital Media and IT Student",
+    "worksFor": "Nait-Student",
+    "location": "Edmonton, Alberta, Canada, Calgary, Alberta, Canada",
+    "countryCode": "CA",
+    "nationality": "",
+    "publisherName": "Jackson LY",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
-    ]
-  },
+  "https://www.linkedin.com/in/jackson-ly-1a0b4b1b9/",
+  "https://github.com/Jacksonly7"
+]
+},
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Jackson Ly",
+    "summary": "a DMIT student at NAIT, currently in my final year of study. I am interested in technology, user experience, research, and software development.",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/Jacksonly7"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/jackson-ly-1a0b4b1b9/"
       },
       {
         "ariaLabel": "dribble profile",
         "screenReaderLabel": "Dribble Profile",
         "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://dribbble.com/Jacksonly7"
       }
     ],
     "supportLink": {
@@ -54,12 +54,12 @@
     },
     "image": {
       "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+      "alt": "memoji of jackson"
     }
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
+    "intro": "Hi, I'm Jackson Ly, a DMIT student at NAIT, currently in my final year of study. I am interested in technology, user experience, research, and software development. I have a strong passion for creating innovative solutions and exploring new technologies.",
     "toolsIntro": "My primary tools of choice includes:",
     "tools": [
       "JavaScript",
@@ -75,17 +75,17 @@
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "contact@jacksonly.com",
+    "location": "Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/jackson-ly-1a0b4b1b9/"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/Jacksonly7"
       },
       {
         "label": "Discord",
@@ -101,7 +101,7 @@
     "title": "Now",
     "helpLabel": "what's that ?",
     "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "status": "Currently completing my final year of study in DMIT at NAIT, and preparing for graduation. I am also actively seeking opportunities to apply my skills and knowledge in real-world projects."
   },
   "sections": {
     "schoolAssignment": {
