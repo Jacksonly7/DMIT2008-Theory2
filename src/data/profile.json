@@ -39,19 +39,10 @@
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
         "url": "https://www.linkedin.com/in/jackson-ly-1a0b4b1b9/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Jacksonly7"
       }
+      
     ],
-    "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
-    },
+    
     "image": {
       "src": "/me.webp",
       "alt": "memoji of jackson"
@@ -60,17 +51,17 @@
   "about": {
     "title": "About me",
     "intro": "Hi, I'm Jackson Ly, a DMIT student at NAIT, currently in my final year of study. I am interested in technology, user experience, research, and software development. I have a strong passion for creating innovative solutions and exploring new technologies.",
-    "toolsIntro": "My primary tools of choice includes:",
+    "toolsIntro": "The technologies I work with include:",
     "tools": [
       "JavaScript",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "Next.js",
+      "C#",
+      ".NET",
+      "SQL"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Beyond coding, I'm interested in exploring the latest trends in technology, user experience, research, and software development and continuous learning.",
+    "approach": "I enjoy learning new technologies, solving problems, and devloping my technical and research skills."
   },
   "contacts": {
     "title": "Let's start working together!",
@@ -86,10 +77,6 @@
       {
         "label": "Github",
         "url": "https://github.com/Jacksonly7"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
       }
     ]
   },
