@@ -35,12 +35,12 @@ export async function getWeatherForProfile(profile, apiKey) {
     weatherUrl.searchParams.set("q", location);
     weatherUrl.searchParams.set("units", "metric");
     weatherUrl.searchParams.set("appid", apiKey);
+  try {
+    const response = await fetch(weatherUrl.toString());
+    if (!response.ok) {
+        throw new Error("OpenWeather request failed with " + response.status);
+    }
 
-    try {
-        const response = await fetch(weatherUrl.toString());
-        if (!response.ok) {
-            throw new Error('OpenWeather request failed with ${response.status}');
-        }
 
         const data = await response.json();
         const current = data?.weather?.[0] || {};
@@ -56,7 +56,8 @@ export async function getWeatherForProfile(profile, apiKey) {
                 ? `https://openweathermap.org/img/wn/${current.icon}@2x.png`
                 : null,
         };
-    } catch {
+    } catch (error) {
+        console.error("Weather request failed:", error.message);
         return {
             location,
             error: "Unable to load current weather right now.",
