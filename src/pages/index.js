@@ -18,7 +18,7 @@ export default function Home({weather}) {
       return;
     }
 
-    const cards = Array.from(document.querySelectorAll(".card"));
+    const cards = Array.from(document.querySelectorAll(".card"));ff
     if (!cards.length) {
       return;
     }
@@ -77,7 +77,7 @@ export default function Home({weather}) {
         <AboutMe about={profileData.about} />
         <ContactsCard contacts={profileData.contacts} />
         <TimeZone timeZone={profileData.timeZone} />
-        <WeatherCard weather={weather} />
+        
          <Now nowInfo={profileData.now} />
         <Card
           colorText="text-neutral-100"
@@ -93,12 +93,9 @@ export default function Home({weather}) {
               {profileData.sections.schoolAssignment.placeholder}
             </p>
           </div>
-        </Card>
-        <ContentPlaceholder
-          title={profileData.sections.comingSoon.title}
-          message={profileData.sections.comingSoon.message}
-          cta={profileData.sections.comingSoon.cta}
-        />
+          
+          </Card>
+          <WeatherCard weather={weather} />
         <Card colSpan="md:col-span-1" rowSpan="md:row-span-1">
           <div className="relative min-h-[44px] overflow-hidden">
             <footer className="absolute inset-0 text-xs opacity-100 translate-y-0 transition-all duration-300 ease-out group-hover:-translate-y-3 group-hover:opacity-0 group-focus-within:-translate-y-3 group-focus-within:opacity-0">
